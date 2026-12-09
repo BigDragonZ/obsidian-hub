@@ -1,0 +1,4 @@
+# Obsidian 本地配置（iPad Git 插件会在这里存 Token，绝不能提交）
+.obsidian/
+.trash/
+.DS_Store
